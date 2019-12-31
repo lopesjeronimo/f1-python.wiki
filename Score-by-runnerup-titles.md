@@ -1,4 +1,21 @@
- Season champion score must be equals to the number of titles of the runner up
+Season champion score must be equals to the number of titles of the runner up.
+
+Examples:
+* Ayrton Senna - 3 titles:
+    * 1988 and 1990 against Alain Prost (who have 4 titles)
+    * 1991 against Nigel Mansell (title)
+    * Senna score 4+4+1 = 9
+
+* Kimi Raikkonen
+    * 2007 title against Lewis Hamilton (6 titles)
+    * Score = 6
+
+* Jacques Villeneuve
+     * 1997 title against Heinz-Harald Frentzen (no title)
+     * Score = 0
+
+***
+
 
 | Driver              |   Score |
 |---------------------|---------|
