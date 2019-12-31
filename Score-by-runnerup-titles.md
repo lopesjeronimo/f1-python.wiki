@@ -1,3 +1,5 @@
+ Season champion score must be equals to the number of titles of the runner up
+
 | Driver              |   Score |
 |---------------------|---------|
 | Lewis Hamilton      |      10 |
