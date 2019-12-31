@@ -3,7 +3,7 @@ Season champion score must be equals to the number of titles of the runner up.
 Examples:
 * Ayrton Senna - 3 titles:
     * 1988 and 1990 against Alain Prost (who have 4 titles)
-    * 1991 against Nigel Mansell (title)
+    * 1991 against Nigel Mansell (1 title)
     * Senna score 4+4+1 = 9
 
 * Kimi Raikkonen
